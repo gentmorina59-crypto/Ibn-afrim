@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Ibn Afrim — Islamisches Wissen & Digitale Bildung</title>
+<meta name="description" content="Ibn Afrim verbindet islamisches Wissen mit digitaler Bildung. Projekte, Texte und Kontakt." />
+<style>
+  :root{
+    --bg:#ffffff;
+    --accent:#0f3d2e;
+    --accent-2:#cfae55;
+    --muted:#6b6b6b;
+    --card:#fbfbfb;
+    --radius:12px;
+    --maxw:1000px;
+    font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:linear-gradient(180deg,#fbfffaf0 0%,#fff 100%);color:#111;line-height:1.5}
+  .wrap{max-width:var(--maxw);margin:32px auto;padding:24px}
+  header{display:flex;gap:18px;align-items:center}
+  .avatar{
+    width:96px;height:96px;border-radius:14px;
+    background:linear-gradient(135deg,var(--accent),#123a33);
+    display:flex;align-items:center;justify-content:center;
+    color:#fff;font-weight:700;font-size:34px;letter-spacing:1px;
+    box-shadow:0 6px 18px rgba(15,61,46,0.12);
+    flex-shrink:0;
+  }
+  h1{margin:0;font-size:22px}
+  .tagline{color:var(--muted);margin-top:6px}
+  nav{margin-left:auto}
+  nav a{color:var(--accent);text-decoration:none;margin-left:14px;font-weight:600}
+  main{display:grid;grid-template-columns:1fr 340px;gap:28px;margin-top:26px}
+  @media (max-width:900px){main{grid-template-columns:1fr}nav{display:none}}
+  .card{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:0 8px 22px rgba(18,58,51,0.04)}
+  .section-title{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+  .section-title h2{margin:0;font-size:18px;color:var(--accent)}
+  .badges{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+  .badge{background:#fff;border:1px solid #eef3f0;padding:6px 10px;border-radius:999px;font-size:13px;color:var(--accent)}
+  .projects{display:grid;gap:12px}
+  .project{padding:12px;border-radius:10px;background:#fff;border:1px solid #f0f2f1}
+  footer{margin-top:26px;padding:18px;text-align:center;color:var(--muted);font-size:14px}
+  .quote{font-style:italic;color:#222;background:linear-gradient(90deg, #fff 0,#fff0 100%);padding:12px;border-radius:8px;border-left:4px solid var(--accent-2)}
+  .meta{color:var(--muted);font-size:13px}
+  .socials a{display:inline-block;margin-right:10px;color:var(--accent);text-decoration:none;font-weight:600}
+  form label{display:block;margin-top:10px;font-weight:600}
+  input[type=text], input[type=email], textarea{
+    width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9e7;margin-top:6px;font-size:14px
+  }
+  button{background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:8px;font-weight:700;cursor:pointer;margin-top:12px}
+  .ornament{width:100%;height:24px;opacity:0.65;margin-top:12px}
+  .islamic-list{list-style:none;padding:0;margin:0}
+  .islamic-list li{padding:10px;border-radius:8px;background:#fff;margin-bottom:10px;border-left:4px solid var(--accent)}
+  .cite{display:block;font-size:13px;color:var(--muted);margin-top:6px}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar" aria-hidden="true">IA</div>
+      <div>
+        <h1>Ibn Afrim</h1>
+        <div class="tagline">Islamisches Wissen · Digitale Bildung · Struktur & Authentizität</div>
+        <div class="badges" aria-hidden="true">
+          <span class="badge">Islamisches Wissen</span>
+          <span class="badge">Digitale Bildung</span>
+          <span class="badge">Struktur & Authentizität</span>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">Über</a>
+        <a href="#islam">Islamische Inhalte</a>
+        <a href="#projects">Projekte</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <!-- ABOUT -->
+        <div id="about" class="card" aria-labelledby="about-title">
+          <div class="section-title"><h2 id="about-title">Über mich</h2></div>
+          <p>
+            Ibn Afrim beschäftigt sich mit islamischem Wissen, spiritueller Lebensführung und moderner Technologie.
+            Sein Fokus liegt darauf, digitale Inhalte mit einer klaren, islamisch fundierten Haltung zugänglich zu machen.
+            Er verbindet traditionelle Quellen mit modernen Werkzeugen, um Wissen strukturiert, authentisch und verständlich zu vermitteln.
+          </p>
+          <p class="meta">Sprache: Deutsch (mit gelegentlichen arabischen Akzenten). Stil: sachlich, reflektiert, lehrreich.</p>
+
+          <div style="margin-top:16px" class="section-title"><h2>Leitgedanke</h2></div>
+          <div class="quote">
+            „Wissen ist Licht — es leitet den Handelnden. Ziel ist nicht Stolz, sondern Aufrichtigkeit und Dienst für die Gemeinschaft.“
+            <span class="cite">— Perspektive & Adab (islamische Haltung)</span>
+          </div>
+
+          <div style="margin-top:16px" class="section-title"><h2>Schlagworte</h2></div>
+          <div class="badges">
+            <span class="badge">Islamische Studien</span>
+            <span class="badge">Web & Tools</span>
+            <span class="badge">Lehre & Kurse</span>
+          </div>
+        </div>
+
+        <!-- ISLAMISCHE INHALTE -->
+        <div id="islam" class="card" style="margin-top:18px" aria-labelledby="islam-title">
+          <div class="section-title"><h2 id="islam-title">Ausgewählte Qur’ān-Verse & Hadith</h2></div>
+          <p>Hier einige Referenzen mit deutscher Übersetzung (Wortlaut: sinngemäße, klare Übertragung; Quellenangabe jeweils darunter).</p>
+
+          <ul class="islamic-list" aria-live="polite">
+            <li>
+              <strong>Qur’ān — Sure 39 (Az-Zumar), Vers 9</strong>
+              <div class="cite">Deutsch (freie, sinngemäße Übertragung): „Sind Gleich diejenigen, die wissen, und diejenigen, die nicht wissen? Nur die mit Verstand bedenken.“</div>
+              <div class="cite">Quelle: Qur’ān 39:9 (vgl. klassische Lektüren).</div>
+            </li>
+
+            <li>
+              <strong>Qur’ān — Sure 3 (Āl ʿImrān), Vers 191</strong>
+              <div class="cite">Deutsch (sinngemäß): „Diejenigen, die im Gedenken an Allah, im Stehen, Sitzen und Liegen, über die Schöpfung der Himmel und der Erde nachdenken: ‚Unser Herr, du hast das nicht umsonst erschaffen. Preis sei dir! Bewahre uns vor dem Feuer.‘“</div>
+              <div class="cite">Quelle: Qur’ān 3:191.</div>
+            </li>
+
+            <li>
+              <strong>Hadith (Sahih Muslim)</strong>
+              <div class="cite">Ar.: «مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ طَرِيقًا إِلَى الْجَنَّةِ»</div>
+              <div class="cite">Dt. (sinngemäß): „Wer einen Weg einschlägt, um Wissen zu erlangen, dem erleichtert Allah einen Weg ins Paradies.“ — Sahih Muslim (Hadith-Sammlung), häufig zitiert (z. B. Muslim, Buch des Wissens).</div>
+            </li>
+          </ul>
+
+          <p style="margin-top:12px" class="meta">
+            Hinweis zu Quellen: Verse sind mit Suren- und Versangaben genannt (zentrale Primärquelle: Qur’ān). Hadith-Referenz: Sahih Muslim, Buch des Wissens. Für vertiefte Studien empfehle ich klassische Tafsir-Ausgaben und Hadith-Editionen (z. B. Ibn Kathir, Tafsir; Sahih Muslim Editionen).
+          </p>
+        </div>
+
+        <!-- PROJECTS -->
+        <div id="projects" class="card" style="margin-top:18px" aria-labelledby="projects-title">
+          <div class="section-title"><h2 id="projects-title">Projekte & Angebote</h2></div>
+
+          <div class="projects">
+            <div class="project">
+              <strong>Digitale Lehrserie — Einführung in islamische Quellen</strong>
+              <div class="meta">Modulstruktur: Grundlagen, Methoden (Usul al-Fiqh, Hadith), Textarbeit</div>
+              <p>Kurzbeschreibung: Konzeption und Materialien für Anfänger und Fortgeschrittene; Reihen aus Texten, Arbeitsblättern und Erklärvideos.</p>
+            </div>
+
+            <div class="project">
+              <strong>Website- und Content-Beratung</strong>
+              <div class="meta">Beratung für Moscheen, Bildungsinitiativen und Einzelpersonen</div>
+              <p>Fokus: klare Struktur, Vertrauenswürdigkeit, islamische Adab-Hinweise bei der Veröffentlichung.</p>
+            </div>
+
+            <div class="project">
+              <strong>Open-Source-Notizen & Tools</strong>
+              <div class="meta">GitHub: projekt-Sammlungen, Vorlagen, kleine Tools</div>
+              <p>Kurze Projektliste: Annotierte Qur’ān-Leselisten, Glossare, Vorlagen für Online-Kurse.</p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- SIDEBAR -->
+      <aside>
+        <div class="card" aria-labelledby="contact-title">
+          <div class="section-title"><h2 id="contact-title">Kontakt</h2></div>
+          <p class="meta">E-Mail: <strong><a href="mailto:kontakt@ibnafrim.com">kontakt@ibnafrim.com</a></strong></p>
+          <p class="meta">Socials:</p>
+          <div class="socials" style="margin-bottom:12px">
+            <a href="https://github.com/ibnafrim" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/ibnafrim" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://instagram.com/ibnafrim" target="_blank" rel="noopener">Instagram</a>
+          </div>
+
+          <form id="contactForm" onsubmit="return handleContact(event)" aria-label="Kontaktformular">
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Dein Name" required />
+
+            <label for="email">E-Mail</label>
+            <input id="email" type="email" placeholder="deine@adresse.tld" required />
+
+            <label for="message">Nachricht</label>
+            <textarea id="message" rows="4" placeholder="Kurz: worum geht's?" required></textarea>
+
+            <button type="submit">Nachricht senden</button>
+            <p class="meta" style="margin-top:8px">Hinweis: Dieses Formular öffnet dein E-Mail-Programm (mailto). Für einen serverseitigen Empfang bitte E-Mail an kontakt@ibnafrim.com.</p>
+          </form>
+        </div>
+
+        <div class="card" style="margin-top:16px" aria-hidden="false">
+          <div class="section-title"><h2>CV / Download</h2></div>
+          <p class="meta">Kein PDF hochgeladen. Zum Bereitstellen deines Lebenslaufs: lade eine PDF hoch oder ersetze den Link unten.</p>
+          <p style="margin-top:12px"><a href="mailto:kontakt@ibnafrim.com?subject=CV%20Anfrage">CV anfordern per E-Mail</a></p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="section-title"><h2>Kurze Notiz</h2></div>
+          <p class="meta">Die Seite präsentiert Inhalte aus einer islamischen Perspektive: Ehrlichkeit (sidq), Aufrichtigkeit (ikhlas) und Dienst (khidma) sind Leitprinzipien.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div class="meta">© <strong>Ibn Afrim</strong> — Gestaltung: schlicht · Farben: Dunkelgrün / Goldakzent</div>
+      <div class="meta" style="margin-top:8px">Quellenhinweis: Qur’ān-Verse wurden mit Suren-/Versangaben versehen. Hadith-Angabe: Sahih Muslim (Buch des Wissens).</div>
+    </footer>
+  </div>
+
+<script>
+  // Simple contact form: constructs a mailto: link and opens it.
+  function handleContact(e){
+    e.preventDefault();
+    const name = encodeURIComponent(document.getElementById('name').value.trim());
+    const email = encodeURIComponent(document.getElementById('email').value.trim());
+    const message = encodeURIComponent(document.getElementById('message').value.trim());
+    const subject = encodeURIComponent('Kontakt via Webseite: ' + name);
+    const body = encodeURIComponent('Name: ' + decodeURIComponent(name) + '\\nE-Mail: ' + decodeURIComponent(email) + '\\n\\nNachricht:\\n' + decodeURIComponent(message));
+    // Use kontakt@ibnafrim.com as recipient (placeholder). This opens user's mail client.
+    const to = 'kontakt@ibnafrim.com';
+    const mailto = 'mailto:' + to + '?subject=' + subject + '&body=' + encodeURIComponent(body);
+    window.location.href = mailto;
+    return false;
+  }
+
+  // Smooth scroll for local nav links
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click', function(e){
+      const target = document.querySelector(this.getAttribute('href'));
+      if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); }
+    });
+  });
+</script>
+</body>
+</html>
